@@ -85,6 +85,10 @@ skill-forge/
 
 See [references/publishing-checklist.md](references/publishing-checklist.md) for README structure, install paths, topics, release tags, and where to find early users.
 
+## Support
+
+If skill-forge saved you time, you can support its development via [PayPal](https://www.paypal.me/shenbaiyouse) or use the **Sponsor** button in the repository sidebar.
+
 ## Contributing
 
 Issues and PRs welcome — especially new validator rules, more language trigger examples, and real-world skill showcases. Please run `python3 scripts/validate_skill.py .` before opening a PR.
