@@ -87,7 +87,7 @@ See [references/publishing-checklist.md](references/publishing-checklist.md) for
 
 ## Support
 
-If skill-forge saved you time, you can support its development via [PayPal](https://www.paypal.me/shenbaiyouse) or use the **Sponsor** button in the repository sidebar.
+If skill-forge saved you time, you can support its development via [PayPal](https://www.paypal.me/shenbai1917) or use the **Sponsor** button in the repository sidebar.
 
 ## Contributing
 
